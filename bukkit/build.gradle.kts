@@ -8,13 +8,13 @@ version = "2.0"
 
 repositories {
     mavenCentral()
-    maven("https://papermc.io/repo/repository/maven-public/")
+    maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://maven.enginehub.org/repo/")
     maven("https://jitpack.io")
     maven("https://maven.daporkchop.net/")
     maven("https://repo.opencollab.dev/snapshot/")
     maven("https://maven.elmakers.com/repository/")
-    maven("https://repo.extendedclip.com/content/repositories/placeholderapi/")
+    maven("https://repo.extendedclip.com/releases/")
 }
 
 dependencies {
@@ -29,12 +29,16 @@ dependencies {
     implementation("fr.minuskube:netherboard-bukkit:1.2.2")
     implementation("com.mysql:mysql-connector-j:8.0.32")
     implementation("com.fasterxml.jackson.core:jackson-databind:2.14.2")
-    implementation("com.github.micycle1:Clipper2-java:1.0.6")
+    implementation("com.github.micycle1:Clipper2-java:1.3.2")
     implementation("com.github.FreshLlamanade:polylabel-java:7639b75b53")
-    compileOnly("me.clip:placeholderapi:2.11.2")
+    compileOnly("me.clip:placeholderapi:2.11.6")
     implementation("org.jogamp.gluegen:gluegen-rt-main:2.3.2")
     implementation("org.jogamp.jogl:jogl-all-main:2.3.2")
     implementation("com.networknt:json-schema-validator:1.0.72")
+}
+
+tasks.named("build") {
+    dependsOn(tasks.named("shadowJar"))
 }
 
 tasks.withType<JavaCompile> {
