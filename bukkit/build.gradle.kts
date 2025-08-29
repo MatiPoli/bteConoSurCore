@@ -17,6 +17,13 @@ repositories {
     maven("https://repo.extendedclip.com/releases/")
 }
 
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(8))
+    }
+}
+
+
 dependencies {
     compileOnly("com.destroystokyo.paper:paper-api:1.12.2-R0.1-SNAPSHOT")
     compileOnly("com.sk89q.worldedit:worldedit-core:6.1.1-SNAPSHOT")
