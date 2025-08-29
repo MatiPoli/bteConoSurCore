@@ -71,16 +71,6 @@ public class DrawPolygonCommand implements CommandExecutor {
             coordinates.add(new Coords2D(plugin, v));
         }
 
-        try {
-            handler.drawPolygon(
-                    coordinates,
-                    new Color(51, 60, 232),
-                    "zdwpelkb"
-            );
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-
         return true;
     }
 }

@@ -333,11 +333,11 @@ public class LegacyConverterCommand implements CommandExecutor {
                                 );
                     }
 
-                    plugin.getTerramapHandler().drawPolygon(
-                            CoordinatesUtils.getCoords2D(plugin, project.getRegionPoints()),
-                            (ownerUUID == null ? new Color(78, 255, 71) : new Color(255, 200, 0)),
-                            id
-                    );
+                    //plugin.getTerramapHandler().drawPolygon(
+                    //       CoordinatesUtils.getCoords2D(plugin, project.getRegionPoints()),
+                    //        (ownerUUID == null ? new Color(78, 255, 71) : new Color(255, 200, 0)),
+                    //        id
+                    //);
                     sender.sendMessage("Created project " + id.toUpperCase() + ".");
                     counter++;
                 } catch (SQLException | IOException e) {

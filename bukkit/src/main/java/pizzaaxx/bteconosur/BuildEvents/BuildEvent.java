@@ -681,11 +681,11 @@ public class BuildEvent implements TourCommand.TourDisplay, ShowcaseContainer {
             this.update("status", "FINISHED");
             this.status = FINISHED;
 
-            plugin.getTerramapHandler().drawPolygon(
-                    CoordinatesUtils.getCoords2D(plugin, ((ProtectedPolygonalRegion) region).getPoints()),
-                    new Color(51, 60, 232),
-                    "event" + id.toUpperCase()
-            );
+            //plugin.getTerramapHandler().drawPolygon(
+            //        CoordinatesUtils.getCoords2D(plugin, ((ProtectedPolygonalRegion) region).getPoints()),
+            //        new Color(51, 60, 232),
+            //        "event" + id.toUpperCase()
+            //);
 
             plugin.getRegionManager().removeRegion("event_" + id);
 

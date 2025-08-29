@@ -114,7 +114,7 @@ public class CreateProjectAction {
         file.createNewFile();
         Files.copy(is, file.toPath(), StandardCopyOption.REPLACE_EXISTING);
 
-        plugin.getTerramapHandler().drawPolygon(coords, new Color(78, 255, 71), id);
+        //plugin.getTerramapHandler().drawPolygon(coords, new Color(78, 255, 71), id);
 
         country.getLogsChannel().sendMessage(":clipboard: Proyecto de tipo `" + type.getDisplayName() + "` y puntaje `" + points + "` creado con la ID `" + id + "`.").queue();
 

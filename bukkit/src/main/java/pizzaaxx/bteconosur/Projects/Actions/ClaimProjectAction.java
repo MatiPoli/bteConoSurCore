@@ -44,7 +44,7 @@ public class ClaimProjectAction {
         for (BlockVector2D vector2D : project.getRegion().getPoints()) {
             coords.add(new Coords2D(plugin, vector2D));
         }
-        plugin.getTerramapHandler().drawPolygon(coords, new Color(255, 200, 0), project.getId());
+        //plugin.getTerramapHandler().drawPolygon(coords, new Color(255, 200, 0), project.getId());
 
         DefaultDomain domain = new DefaultDomain();
         domain.addPlayer(owner);

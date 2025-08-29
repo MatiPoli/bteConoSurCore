@@ -260,7 +260,7 @@ public class RegisterFinishedCommand extends ListenerAdapter implements CommandE
         ServerPlayer s = plugin.getPlayerRegistry().get(owner);
         s.getProjectManager().addFinished(type.getCountry(), type);
 
-        plugin.getTerramapHandler().drawPolygon(CoordinatesUtils.getCoords2D(plugin, vectors), new Color(51, 60, 232), id);
+        //plugin.getTerramapHandler().drawPolygon(CoordinatesUtils.getCoords2D(plugin, vectors), new Color(51, 60, 232), id);
 
         InputStream is = plugin.getSatMapHandler().getMapStream(
                 new SatMapHandler.SatMapPolygon(

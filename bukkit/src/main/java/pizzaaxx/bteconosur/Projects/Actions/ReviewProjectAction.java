@@ -286,7 +286,7 @@ public class ReviewProjectAction {
                 for (BlockVector2D vector2D : project.getRegion().getPoints()) {
                     coords.add(new Coords2D(plugin, vector2D));
                 }
-                plugin.getTerramapHandler().drawPolygon(coords, new Color(51, 60, 232), id);
+                //plugin.getTerramapHandler().drawPolygon(coords, new Color(51, 60, 232), id);
                 plugin.getRegionManager().removeRegion("project_" + project.getId());
 
                 plugin.getProjectRegistry().unload(project.getId());
