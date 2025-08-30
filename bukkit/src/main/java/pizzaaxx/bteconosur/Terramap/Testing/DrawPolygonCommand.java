@@ -11,7 +11,6 @@ import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 import pizzaaxx.bteconosur.BTEConoSur;
 import pizzaaxx.bteconosur.Geo.Coords2D;
-import pizzaaxx.bteconosur.Terramap.TerramapHandler;
 import pizzaaxx.bteconosur.Utils.StringUtils;
 
 import java.awt.*;
@@ -35,11 +34,7 @@ public class DrawPolygonCommand implements CommandExecutor {
         if (args.length > 0) {
             if (args[0].equals("delete")) {
                 if (args.length > 1) {
-                    try {
-                        plugin.getTerramapHandler().deletePolygon(args[1]);
-                    } catch (IOException e) {
-                        sender.sendMessage("Error deleting polygon.");
-                    }
+
                 }
             }
             return true;
@@ -64,7 +59,7 @@ public class DrawPolygonCommand implements CommandExecutor {
 
         Polygonal2DRegion polyRegion = (Polygonal2DRegion) region;
 
-        TerramapHandler handler = plugin.getTerramapHandler();
+        //TerramapHandler handler = plugin.getTerramapHandler();
 
         List<Coords2D> coordinates = new ArrayList<>();
         for (BlockVector2D v : polyRegion.getPoints()) {

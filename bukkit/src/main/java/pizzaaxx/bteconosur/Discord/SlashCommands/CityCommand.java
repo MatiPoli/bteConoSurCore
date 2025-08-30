@@ -320,9 +320,9 @@ public class CityCommand extends ListenerAdapter implements SlashCommandContaine
              for (int x = minTileX; x <= maxTileX; x++) {
                  for (int y = minTileY; y <= maxTileY; y++) {
 
-                     BufferedImage tile = plugin.getTerramapHandler().getTile(x, y, zoom);
+                     //BufferedImage tile = plugin.getTerramapHandler().getTile(x, y, zoom);
 
-                     g.drawImage(tile, (x - minTileX) * 256, (y - minTileY) * 256, null);
+                     //g.drawImage(tile, (x - minTileX) * 256, (y - minTileY) * 256, null);
 
                  }
              }

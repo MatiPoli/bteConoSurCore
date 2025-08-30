@@ -74,8 +74,6 @@ import pizzaaxx.bteconosur.SQL.SQLManager;
 import pizzaaxx.bteconosur.Scoreboard.ScoreboardDisplay;
 import pizzaaxx.bteconosur.Scoreboard.ScoreboardHandler;
 import pizzaaxx.bteconosur.Tablist.TablistExpansion;
-import pizzaaxx.bteconosur.Terramap.TerramapHandler;
-import pizzaaxx.bteconosur.Terramap.TerramapServer;
 import pizzaaxx.bteconosur.Utils.FuzzyMatching.FuzzyMatcher;
 import pizzaaxx.bteconosur.Utils.SatMapHandler;
 import pizzaaxx.bteconosur.WorldEdit.Assets.AssetFillCommand;
@@ -224,13 +222,13 @@ public class BTEConoSur extends JavaPlugin implements Prefixable, ScoreboardDisp
         return satMapHandler;
     }
 
-    private final TerramapHandler terramapHandler = new TerramapHandler(this);
+    //private final TerramapHandler terramapHandler = new TerramapHandler(this);
 
-    public TerramapHandler getTerramapHandler() {
-        return terramapHandler;
-    }
+    //public TerramapHandler getTerramapHandler() {
+    //    return terramapHandler;
+    //}
 
-    TerramapServer terramapServer = new TerramapServer(this);
+    //TerramapServer terramapServer = new TerramapServer(this);
 
     private final DiscordHandler discordHandler = new DiscordHandler();
 
@@ -611,14 +609,6 @@ public class BTEConoSur extends JavaPlugin implements Prefixable, ScoreboardDisp
 
         }
 
-        try {
-            terramapServer.init();
-            this.log("Terramap server started on " + terramapServer.getServer().getAddress().getHostName() + ":" + terramapServer.getServer().getAddress().getPort());
-        } catch (Exception e) {
-            e.printStackTrace();
-            this.error("The Terramap tile server couldn't be started.");
-        }
-
         chatHandler.registerChat(new GlobalChat(this, chatHandler));
         for (Country country : countryManager.getAllCountries()) {
             chatHandler.registerChat(new CountryChat(this, chatHandler, country));
@@ -656,11 +646,6 @@ public class BTEConoSur extends JavaPlugin implements Prefixable, ScoreboardDisp
 
     @Override
     public void onDisable() {
-        try {
-            terramapServer.stop();
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
         EmbedBuilder embedBuilder = new EmbedBuilder();
         embedBuilder.setColor(Color.RED);
         embedBuilder.setTitle("El servidor se ha apagado.");

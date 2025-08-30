@@ -40,7 +40,7 @@ public class DeleteProjectAction {
             serverPlayer.getProjectManager().removeProject(project);
         }
 
-        plugin.getTerramapHandler().deletePolygon(project.getId());
+        //plugin.getTerramapHandler().deletePolygon(project.getId());
 
         plugin.getSqlManager().delete(
                 "projects",

@@ -281,7 +281,7 @@ public class ReviewProjectAction {
                         )
                 ).execute();
 
-                plugin.getTerramapHandler().deletePolygon(project.getId());
+                //plugin.getTerramapHandler().deletePolygon(project.getId());
                 List<Coords2D> coords = new ArrayList<>();
                 for (BlockVector2D vector2D : project.getRegion().getPoints()) {
                     coords.add(new Coords2D(plugin, vector2D));
