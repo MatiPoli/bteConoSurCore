@@ -32,6 +32,7 @@ public class DeleteProjectAction {
         plugin.getRegionManager().removeRegion("project_" + project.getId());
 
         for (UUID memberUUID : project.getAllMembers()) {
+            if (memberUUID == null) continue;
             ServerPlayer serverPlayer = plugin.getPlayerRegistry().get(memberUUID);
             serverPlayer.sendNotification(
                     project.getPrefix() + "Tu proyecto §a" + project.getDisplayName() + "§f ha sido eliminado.",
