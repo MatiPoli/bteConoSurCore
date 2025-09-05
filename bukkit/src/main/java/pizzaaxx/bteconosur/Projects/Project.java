@@ -119,7 +119,7 @@ public class Project implements JSONParsable, Prefixable, ProjectWrapper, Scoreb
 
             requests = new HashSet<>();
 
-            while (set.next()) {
+            while (requestsSet.next()) {
                 requests.add(plugin.getSqlManager().getUUID(requestsSet, "target"));
             }
 
